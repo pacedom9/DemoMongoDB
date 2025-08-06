@@ -1,0 +1,6 @@
+@MONGODBDEMO_HostAddress = http://localhost:5281
+
+GET {{MONGODBDEMO_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
